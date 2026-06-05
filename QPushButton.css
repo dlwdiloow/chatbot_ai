@@ -1,0 +1,24 @@
+/* QPushButton.css */
+
+QPushButton {
+    background-color: #8a2be2; /* BlueViolet (Ta couleur signature) */
+    color: white;
+    border: none;
+    border-radius: 8px; /* Coins arrondis */
+    padding: 10px 20px; /* Le bouton respire */
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Quand on passe la souris dessus */
+QPushButton:hover {
+    background-color: #9d46ff; /* Un peu plus clair */
+    cursor: pointer;
+}
+
+/* Quand on clique */
+QPushButton:pressed {
+    background-color: #4b0082; /* Plus foncé (Indigo) */
+    padding-top: 11px; /* Petit effet d'enfoncement */
+    padding-bottom: 9px;
+}

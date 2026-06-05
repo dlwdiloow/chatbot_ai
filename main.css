@@ -1,0 +1,41 @@
+/* main.css */
+
+/* Configuration générale */
+* {
+    font-family: 'Segoe UI', sans-serif; /* Police moderne standard Windows */
+    font-size: 14px;
+    color: #e0e0e0; /* Texte gris clair (pas blanc pur pour moins fatiguer les yeux) */
+}
+
+/* La fenêtre principale */
+QMainWindow {
+    background-color: #1e1e1e; /* Gris anthracite "VS Code style" */
+}
+
+/* Le conteneur principal */
+QWidget {
+    background-color: #1e1e1e;
+}
+
+/* Les textes (Labels) "User:" et "Bot:" */
+QLabel {
+    font-weight: bold;
+    padding: 5px;
+}
+
+/* Le champ de saisie (Input) */
+QLineEdit {
+    background-color: #2d2d2d; /* Légèrement plus clair que le fond */
+    border: 1px solid #3e3e3e;
+    border-radius: 8px; /* Coins arrondis */
+    padding: 8px; /* Espace à l'intérieur pour que le texte ne colle pas aux bords */
+    color: #ffffff;
+    
+}
+QLineEdit:hover{
+    background-color: #8a2be2; /* Couleur de sélection violette */
+}
+
+QLineEdit:focus {
+    border: 1px solid #8a2be2; /* Bordure violette quand on écrit dedans */
+}
